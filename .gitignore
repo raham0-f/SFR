@@ -1,0 +1,37 @@
+# Signing keys & local secrets
+*.jks
+*.keystore
+*keystore*.properties
+signing.properties
+local.properties
+.env
+
+# Logs & local diagnostics
+*.log
+sfr_diag.log
+*.sfr
+
+# Windows C++ / MinGW build outputs
+windows-server/build/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.d
+
+# Android Gradle build outputs
+android-client/.gradle/
+android-client/build/
+android-client/app/build/
+android-client/captures/
+*.apk
+*.aab
+*.ap_
+
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
